@@ -3,7 +3,7 @@
 Five kits that let Claude make, edit and clip videos. Click any of them for demos and setup.
 
 <table>
-<tr><td align="center" width="340"><a href="https://github.com/kashifhussa1n/ricksclips-animation-shorts"><img src="media/ricksclips-preview-v2.gif" width="200"></a></td>
+<tr><td align="center" width="340"><a href="https://github.com/kashifhussa1n/ricksclips-animation-shorts"><img src="media/ricksclips-preview-final.gif" width="200"></a></td>
 <td>
 
 ### [Ricks Clips Animation Shorts](https://github.com/kashifhussa1n/ricksclips-animation-shorts)
